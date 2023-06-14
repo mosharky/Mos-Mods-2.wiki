@@ -97,7 +97,7 @@ these mods need more time in the oven
 ![](https://i.imgur.com/je11mGX.png)
 
 
-4. Download the attached zip (or the latest update) file and import it
+4. Download the [latest modpack zip file](https://drive.google.com/drive/folders/17IV8x7djreMBMwFRBoGeBnIrVEKZuKd7?usp=sharing) file and import it
 5. You should now see a new instance, "Minecraft Realm Gaming". You can start playing from here! Just hover over the instance and hit "play".
 
 
