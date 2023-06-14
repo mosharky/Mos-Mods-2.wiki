@@ -3,6 +3,10 @@
 - The modpack, so far, has 73 mods. A good chunk of them are library or dependencies; they do nothing.
 - 3-4 gb of ram allocated are recommended
 
+# Navigation
+- [Mod list](https://github.com/mosharky/realm-gaming/wiki#mod-list)
+- [Guides (Installation, Updating, etc)](https://github.com/mosharky/realm-gaming/wiki#guides)
+- [Additional Information](https://github.com/mosharky/realm-gaming/wiki#additional-information)
 ***
 <b><h1 align="center">Mod List</h1></b>
 <i><p align="center">library/dependency mods not included</p></i>
