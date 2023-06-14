@@ -23,7 +23,6 @@
 - Domestication Innovation (more tameable vanilla mobs, more pet mechanics, pet improvements, pet enchantments)
 - More Axolotl Variants
 - Musical Foxes (lets foxes play horn sounds if there is one in their mouth)
-	- will be added at a later date
 
 ## Deco / Blocks
 - Additional Lanterns (lanterns can be turned on/off and dyed)
