@@ -6,7 +6,7 @@
 # Navigation
 - [Mod list](https://github.com/mosharky/realm-gaming/wiki#mod-list)
 - [Guides](https://github.com/mosharky/realm-gaming/wiki#guides)
-	- [Installing](https://github.com/mosharky/realm-gaming/wiki#installing-the-modpack)
+	- [Installing the modpack](https://github.com/mosharky/realm-gaming/wiki#installing-the-modpack)
 	- [Allocating more ram](https://github.com/mosharky/realm-gaming/wiki#allocating-more-ram)
 	- [Modifying the modpack](https://github.com/mosharky/realm-gaming/wiki#modifying-the-modpack)
 	- [Updating the modpack](https://github.com/mosharky/realm-gaming/wiki#updating-the-modpack)
