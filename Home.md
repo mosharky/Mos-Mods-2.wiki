@@ -1,5 +1,4 @@
-This is the information hub for the realm server thing! Take a look at the sidebar for other information.
-
+This is the information hub for the realm server thing! Take a look at the sidebar for faster navigatoin.
 
 <b><h1 align="center">Mod List</h1></b>
 ## Mobs
@@ -124,4 +123,4 @@ You'll want to have the folders of both the old and new instance open by:
 - You can press 0 in your numpad to disable the widget at the top of your screen when you look at something
 - You can see what the enchantments from I Wanna Skate do [here](https://github.com/AlexModGuy/IWannaSkate/blob/e0a29a592c9406c29ae14149503fbe737caba400/src/main/resources/assets/iwannaskate/lang/en_us.json#LL123C54-L123C54)
 - You can see what the enchantments from Domestication Innovation do [here](https://github.com/AlexModGuy/DomesticationInnovation/blob/63574a4cfd0cc9e2b3a3619926abfb449230ad52/src/main/resources/assets/domesticationinnovation/lang/en_us.json#L47)
-- [This resource pack](https://www.curseforge.com/minecraft/texture-packs/fresh-animations)) that improves animations in vanilla mobs significantly is compatible with the modpack
+- If you want better animations for vanilla mobs, get the [Fresh Animations](https://www.curseforge.com/minecraft/texture-packs/fresh-animations) resource pack. It's compatible with the modpack
