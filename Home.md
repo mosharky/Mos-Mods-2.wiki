@@ -1,7 +1,7 @@
 This is the information hub for the realm server thing! Take a look at the sidebar for other information.
 
-# Mod list
 
+<b><h1 align="center">Mod List</h1></b>
 ## Mobs
 - Alex's Mobs (adds 89+ new mobs, very well made, all mobs have unique utilities, drops, etc)
 - Breedable Killer Rabbit (adds small chance for killer rabbit to be bred from two rabbits)
@@ -13,7 +13,7 @@ This is the information hub for the realm server thing! Take a look at the sideb
 - Additional Lanterns (lanterns can be turned on/off and dyed)
 - Dramatic Doors (1-block tall or 3-block tall doors)
 - Echo Chest (chest that sucks up surrounding items and experience)
-- Snowy Spirit (christmas/Snow themed decoration mod)
+- ~~Snowy Spirit (christmas/Snow themed decoration mod)~~ **TEMPORARILY REMOVED**
 - Supplementaries (miscellaneous & functional decorations)
 
 ## Utility / QoL
@@ -58,3 +58,56 @@ This is the information hub for the realm server thing! Take a look at the sideb
 ## Other
 - Entity Model Features (optifine feature)
 - Entity Texture Features (optifine feature)
+
+
+***
+<b><h1 align="center">Guides</h1></b>
+
+## Installing the modpack
+
+1. Install the Standalone version of CurseForge from https://www.curseforge.com/download/app#download-options
+2. Once installed, open CurseForge. You should see a menu to choose which game you'd like to modify. Click Minecraft.
+3. In the next menu (My Modpacks), on the top right, click "Create Custom Profile" and press "import a previously created profile"
+![](https://i.imgur.com/je11mGX.png)
+4. Download the attached zip (or the latest update) file and import it
+5. You should now see a new instance, "Minecraft Realm Gaming". You can start playing from here! Just hover over the instance and hit "play".
+
+
+## Modifying the modpack
+If you want to modify the modpack at all, you can only add & remove "Client" and "Performance" mods if you'd like to play on the server. To see which is which, refer to the mod list (scroll up a while)
+
+Before you modify, you should:
+1. Click on the "Minecraft Realm Gaming" instance
+2. On the right right, there's a button with three dots. Click it and select "Profile options"
+![](https://i.imgur.com/2kWIsLN.png)
+
+3. Make sure the "Allow content management for this profile" checkbox is checked
+
+### How to add a mod:
+1. Click on the "Minecraft Realm Gaming" instance (or right-click on the instance itself and "Add More Content")
+2. Click on the puzzle piece icon on the right, "Add More Content"
+
+### How to remove a mod:
+1. Click on the garbage icon to the right of each listed mod
+
+### How to disable a mod:
+1. Click on the toggle bar thing to the very right of any mod. Grayed out = disabled
+
+
+## Updating the modpack
+If an update occurs, everyone will have to import the zip file again. This means that some client-side data won't transfer (minimap data, personal modifications to the modpack, and settings & keybinds)
+
+You'll want to have the folders of both the old and new instance open by:
+1. Going to the "My Modpacks" menu in CurseForge
+2. Right-clicking on each instance and selecting "Open folder"
+
+### Transferring map data
+1. Copy-paste the `XaeroWaypoints` folder from the old instance to the new
+2. Copy-paste `XaeroWorldMap` folder from the old instance to the new
+
+### Transferring settings/keybinds
+1. Copy-paste the `options.txt` file from the old instance to the new
+hes 
+
+## Other info
+- If you want shaders, you'll have to install the [Oculus]([Oculus - Minecraft Mods - CurseForge](https://www.curseforge.com/minecraft/mc-mods/oculus)) mod. It introduces a few visual bugs, even if not using shaders, so we opted to keep this mod out of the modpack and leave it as a choice for anyone to make
