@@ -8,6 +8,7 @@ This is the information hub for the realm server thing! Take a look at the sideb
 - Domestication Innovation (more tameable vanilla mobs, more pet mechanics, pet improvements, pet enchantments)
 - More Axolotl Variants
 - Musical Foxes (lets foxes play horn sounds if there is one in their mouth)
+- Rats (adds rats with extremely in-depth mechanics as a pet)
 
 ## Deco / Blocks
 - Additional Lanterns (lanterns can be turned on/off and dyed)
@@ -44,6 +45,7 @@ This is the information hub for the realm server thing! Take a look at the sideb
 - ShulkerBoxTooltip (shows the contents of a shulker box when hovering over it)
 - Xaero's Minimap (minimap mod)
 - Xaero's World Map (world map mod)
+- Beautified Chat (formats chat and makes it much easier to look at)
 
 ## Performance
 - Clumps (clusters xp orbs together)
@@ -112,5 +114,14 @@ You'll want to have the folders of both the old and new instance open by:
 1. Copy-paste the `options.txt` file from the old instance to the new
 
 
-## Other info
+***
+
+
+<b><h1 align="center">Additional Information</h1></b>
 - If you want shaders, you'll have to install the [Oculus](https://www.curseforge.com/minecraft/mc-mods/oculus)) mod. It introduces a few visual bugs, even if not using shaders, so we opted to keep this mod out of the modpack and leave it as a choice for anyone to make
+- You can toggle the item list that displays to the right of your inventory by pressing CTRL + O. Recommended since having it up does decrease performance, especially when looking at items from the Handcrafted mod's blocks due to a bug
+- You can press R to toggle a shuffle through the blocks in your inventory for easier "randomized" block placement
+- You can press 0 in your numpad to disable the widget at the top of your screen when you look at something
+- You can see what the enchantments from I Wanna Skate do [here](https://github.com/AlexModGuy/IWannaSkate/blob/e0a29a592c9406c29ae14149503fbe737caba400/src/main/resources/assets/iwannaskate/lang/en_us.json#LL123C54-L123C54)
+- You can see what the enchantments from Domestication Innovation do [here](https://github.com/AlexModGuy/DomesticationInnovation/blob/63574a4cfd0cc9e2b3a3619926abfb449230ad52/src/main/resources/assets/domesticationinnovation/lang/en_us.json#L47)
+- [This resource pack](https://www.curseforge.com/minecraft/texture-packs/fresh-animations)) that improves animations in vanilla mobs significantly is compatible with the modpack
