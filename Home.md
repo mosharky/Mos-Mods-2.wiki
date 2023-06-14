@@ -110,7 +110,7 @@ You'll want to have the folders of both the old and new instance open by:
 
 ### Transferring settings/keybinds
 1. Copy-paste the `options.txt` file from the old instance to the new
-hes 
+
 
 ## Other info
-- If you want shaders, you'll have to install the [Oculus]([Oculus - Minecraft Mods - CurseForge](https://www.curseforge.com/minecraft/mc-mods/oculus)) mod. It introduces a few visual bugs, even if not using shaders, so we opted to keep this mod out of the modpack and leave it as a choice for anyone to make
+- If you want shaders, you'll have to install the [Oculus](https://www.curseforge.com/minecraft/mc-mods/oculus)) mod. It introduces a few visual bugs, even if not using shaders, so we opted to keep this mod out of the modpack and leave it as a choice for anyone to make
