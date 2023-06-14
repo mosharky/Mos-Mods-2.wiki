@@ -68,7 +68,10 @@ This is the information hub for the realm server thing! Take a look at the sideb
 1. Install the Standalone version of CurseForge from https://www.curseforge.com/download/app#download-options
 2. Once installed, open CurseForge. You should see a menu to choose which game you'd like to modify. Click Minecraft.
 3. In the next menu (My Modpacks), on the top right, click "Create Custom Profile" and press "import a previously created profile"
+
 ![](https://i.imgur.com/je11mGX.png)
+
+
 4. Download the attached zip (or the latest update) file and import it
 5. You should now see a new instance, "Minecraft Realm Gaming". You can start playing from here! Just hover over the instance and hit "play".
 
