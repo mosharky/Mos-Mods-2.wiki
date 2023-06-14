@@ -1,20 +1,26 @@
 *This is the information hub for the realm server thing! Take a look at the sidebar for faster navigation.*
 
+- The modpack, so far, has 73 mods. A good chunk of them are library or dependencies; they do nothing.
+- 3-4 gb of ram allocated are recommended
+
 ***
 <b><h1 align="center">Mod List</h1></b>
+<i><p align="center">library/dependency mods not included</p></i>
+## Content
+- Occultism (talk to spirits, rituals, do some automation stuff, get high)
+
 ## Mobs
 - Alex's Mobs (adds 89+ new mobs, very well made, all mobs have unique utilities, drops, etc)
 - Breedable Killer Rabbit (adds small chance for killer rabbit to be bred from two rabbits)
 - Domestication Innovation (more tameable vanilla mobs, more pet mechanics, pet improvements, pet enchantments)
 - More Axolotl Variants
 - Musical Foxes (lets foxes play horn sounds if there is one in their mouth)
-- Rats (adds rats with extremely in-depth mechanics as a pet)
+	- will be added at a later date
 
 ## Deco / Blocks
 - Additional Lanterns (lanterns can be turned on/off and dyed)
 - Dramatic Doors (1-block tall or 3-block tall doors)
 - Echo Chest (chest that sucks up surrounding items and experience)
-- ~~Snowy Spirit (christmas/Snow themed decoration mod)~~ **TEMPORARILY REMOVED**
 - Supplementaries (miscellaneous & functional decorations)
 
 ## Utility / QoL
@@ -36,6 +42,7 @@
 
 ## Client / Optional
 *these can be added and removed freely - you'll still be able to connect to the server*
+- Beautified Chat (formats chat and makes it much easier to look at)
 - Borderless Windows (borderless windowed instead of fullscreen)
 - Client Tweaks (small QoL tweaks like hiding shields if not using sword, recipe book doesnt move inventory, and more)
 - Inventory Profiles Next (inventory sorting, can use mouse wheel to transfer items individually, auto refills blocks)
@@ -43,9 +50,10 @@
 - Just Enough Items (scrollable item list in your inventory to view all items and their recipes)
 - Just Enough Professions (shows villager trades)
 - ShulkerBoxTooltip (shows the contents of a shulker box when hovering over it)
+- Simple Voice Chat (voice chat mod for the server)
+- Sound Physics Remastered (provides realistic sound attenuation, reverberation, and absorption through blocks, and is compatible with the voice chat mod)
 - Xaero's Minimap (minimap mod)
 - Xaero's World Map (world map mod)
-- Beautified Chat (formats chat and makes it much easier to look at)
 
 ## Performance
 - Clumps (clusters xp orbs together)
@@ -55,11 +63,26 @@
 - Rubidium (boosts fps twofold or threefold)
 - Rubidium Extras (more optifine options)
 - Seamless (combines block collision boxes)
+- Spark (allows us to profile performance-decreasing)
 - TexTrue's Rubidium Options (rubidium addon to make the options look better)
 
+## Modpack tools
+- Info Datapack (allows us to add tooltips to certain items)
+- Global Packs (allows us to add datapacks to everything in an easier way)
+
 ## Other
-- Entity Model Features (optifine feature)
-- Entity Texture Features (optifine feature)
+- Entity Model Features (optifine feature port)
+- Entity Texture Features (optifine feature port)
+
+## Non-mods included
+- Custom datapack to make it all work
+- Fresh Animations (vanilla mob animations remade, very optional)
+
+## Will be added later
+these mods need more time in the oven
+- Snowy Spirit (christmas/snow themed decoration mod)
+- Rats (adds rats with extremely in-depth mechanics as a pet)
+
 
 
 ***
@@ -76,6 +99,13 @@
 
 4. Download the attached zip (or the latest update) file and import it
 5. You should now see a new instance, "Minecraft Realm Gaming". You can start playing from here! Just hover over the instance and hit "play".
+
+
+## Allocating more ram
+The modpack needs just a bit more ram allocated than vanilla Minecraft.
+1. On CurseForge, on the bottom left, click the cog-wheel icon "Settings"
+2. Go to Game Specific settings with Minecraft
+3. Scroll down to Java settings and allocate 3-4000MB (recommended 4096)
 
 
 ## Modifying the modpack
@@ -119,6 +149,8 @@ You'll want to have the folders of both the old and new instance open by:
 
 <b><h1 align="center">Additional Information</h1></b>
 - If you want shaders, you'll have to install the [Oculus](https://www.curseforge.com/minecraft/mc-mods/oculus)) mod. It introduces a few visual bugs, even if not using shaders, so we opted to keep this mod out of the modpack and leave it as a choice for anyone to make
+- You can check out every mod we've got when on the main menu with the "Mods" button
+	- if you'd like to disable the sound physics mod, you can by navigating to it and configuring it 
 - About that right-hand item display stuff:
 	- You can toggle the display by pressing CTRL + O. Recommended since having it up does decrease performance, especially when looking at blocks from the Handcrafted mod due to a bug
 	- Left clicking or pressing "R"  on an item will show you how to obtain it (what recipes output that item)
