@@ -119,9 +119,13 @@ You'll want to have the folders of both the old and new instance open by:
 
 <b><h1 align="center">Additional Information</h1></b>
 - If you want shaders, you'll have to install the [Oculus](https://www.curseforge.com/minecraft/mc-mods/oculus)) mod. It introduces a few visual bugs, even if not using shaders, so we opted to keep this mod out of the modpack and leave it as a choice for anyone to make
-- You can toggle the item list that displays to the right of your inventory by pressing CTRL + O. Recommended since having it up does decrease performance, especially when looking at items from the Handcrafted mod's blocks due to a bug
+- About that right-hand item display stuff:
+	- You can toggle the display by pressing CTRL + O. Recommended since having it up does decrease performance, especially when looking at blocks from the Handcrafted mod due to a bug
+	- Left clicking or pressing "R"  on an item will show you how to obtain it (what recipes output that item)
+	- Right clicking or pressing "U" on an item will show you its uses (what recipes use that item)
 - You can press R to toggle a shuffle through the blocks in your inventory for easier "randomized" block placement
 - You can press 0 in your numpad to disable the widget at the top of your screen when you look at something
 - You can see what the enchantments from I Wanna Skate do [here](https://github.com/AlexModGuy/IWannaSkate/blob/e0a29a592c9406c29ae14149503fbe737caba400/src/main/resources/assets/iwannaskate/lang/en_us.json#LL123C54-L123C54)
 - You can see what the enchantments from Domestication Innovation do [here](https://github.com/AlexModGuy/DomesticationInnovation/blob/63574a4cfd0cc9e2b3a3619926abfb449230ad52/src/main/resources/assets/domesticationinnovation/lang/en_us.json#L47)
 - If you want better animations for vanilla mobs, get the [Fresh Animations](https://www.curseforge.com/minecraft/texture-packs/fresh-animations) resource pack. It's compatible with the modpack
+- You can craft the Animal Dictionary to see where each newly added animal is found and what they do
