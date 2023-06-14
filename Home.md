@@ -1,5 +1,6 @@
-This is the information hub for the realm server thing! Take a look at the sidebar for faster navigatoin.
+*This is the information hub for the realm server thing! Take a look at the sidebar for faster navigation.*
 
+***
 <b><h1 align="center">Mod List</h1></b>
 ## Mobs
 - Alex's Mobs (adds 89+ new mobs, very well made, all mobs have unique utilities, drops, etc)
