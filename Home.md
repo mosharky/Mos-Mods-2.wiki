@@ -49,7 +49,6 @@
 
 ## Client / Optional
 *these can be added and removed freely - you'll still be able to connect to the server*
-- Beautified Chat (formats chat and makes it much easier to look at)
 - Borderless Windows (borderless windowed instead of fullscreen)
 - Client Tweaks (small QoL tweaks like hiding shields if not using sword, recipe book doesnt move inventory, and more)
 - Inventory Profiles Next (inventory sorting, can use mouse wheel to transfer items individually, auto refills blocks)
