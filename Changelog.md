@@ -19,7 +19,6 @@
 - My Server Is Compatible (no more FML error)
 - Passthrough Signs (signs & item frames on chests will open the chest instead)
 - Responsive Shields (no more shield delay)
-- Unlit Campfire (placed campfires are unlit)
 - Snowy Spirit (christmas furniture stuff!)
 
 
