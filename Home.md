@@ -138,21 +138,23 @@ Before you modify, you should:
 
 3. Make sure the "Allow content management for this profile" checkbox is checked
 
-### How to add a mod:
+### How to add a mod
 1. Click on the "Minecraft Realm Gaming" instance (or right-click on the instance itself and "Add More Content")
 2. Click on the puzzle piece icon on the right, "Add More Content"
 
-### How to remove a mod:
+### How to remove a mod
 1. Click on the garbage icon to the right of each listed mod
 
-### How to disable a mod:
+### How to disable a mod
 1. Click on the toggle bar thing to the very right of any mod. Grayed out = disabled
 
 
 ## Updating the modpack
-If an update occurs, everyone will have to import the zip file again. This means that some client-side data won't transfer (minimap data, personal modifications to the modpack, and settings & keybinds)
+If an update occurs, everyone will have to import the zip file again. This means that some client-side data won't transfer (minimap data, personal modifications to the modpack, settings, keybinds, etc)
 
-You'll want to have the folders of both the old and new instance open by:
+In order to update, just repeat steps 3-5 of the installation guide, except with the latest version of the modpack.
+
+For the next two things, you'll want to have the folders of both the old and new instance open by:
 1. Going to the "My Modpacks" menu in CurseForge
 2. Right-clicking on each instance and selecting "Open folder"
 
@@ -172,7 +174,7 @@ You'll want to have the folders of both the old and new instance open by:
 - You can check out every mod we've got when on the main menu with the "Mods" button
 	- if you'd like to disable the sound physics mod, you can by navigating to it and configuring it 
 - About that right-hand item display stuff:
-	- You can toggle the display by pressing CTRL + O. Recommended since having it up does decrease performance, especially when looking at blocks from the Handcrafted mod due to a bug
+	- You can toggle the display by pressing CTRL + O. Recommended since having it up does decrease performance,.
 	- Left clicking or pressing "R"  on an item will show you how to obtain it (what recipes output that item)
 	- Right clicking or pressing "U" on an item will show you its uses (what recipes use that item)
 - You can press R to toggle a shuffle through the blocks in your inventory for easier "randomized" block placement
