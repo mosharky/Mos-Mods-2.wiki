@@ -15,7 +15,9 @@
 <b><h1 align="center">Mod List</h1></b>
 <i><p align="center">library/dependency mods not included</p></i>
 ## Content
+- CC: Tweaked (programmable computers that do things for you if you know how to code in Lua (i have to learn the language so this isn't an unfair biased mod!!!!))
 - Occultism (talk to spirits, rituals, do some automation stuff, get high)
+
 
 ## Mobs
 - Alex's Mobs (adds 89+ new mobs, very well made, all mobs have unique utilities, drops, etc)
@@ -28,29 +30,39 @@
 - Additional Lanterns (lanterns can be turned on/off and dyed)
 - Dramatic Doors (1-block tall or 3-block tall doors)
 - Echo Chest (chest that sucks up surrounding items and experience)
+- Snowy Spirit (christmas furniture stuff!)
 - Supplementaries (miscellaneous & functional decorations)
 
 ## Utility / QoL
 - Chunk Loaders (loads a given chunk at all times; useful for certain farms)
 - Controlling (allows searching for specific keybinds)
+- Corpse (keepInventory lite)
 - Cosmetic Armor (allows having a different armor set cosmetically, or you can hide the armor you're currently wearing)
 - DisguisedHeads (takes the players skin when wearing their head)
 - Double Doors (automatically opens the 2nd door when opening a double-door)
+- Enchantment Descriptions (descriptions)
 - Flourish (flower replication through bonemeal)
 - Followers Teleport Too (teleports pets when you teleport too through commands)
 - Hey Berry! (disables villager damage from berry bushes and player damage if armored)
 - HorseInBoat (horseinboat)
 - Leaves Be Gone (quicker leaf decay)
+- More Overlays Updated (you can search for items in your inventory and visualize light levels with a keybind)
 - Mouse Tweaks (mouse QoL stuff)
+- My Server Is Compatible (no more FML error)
 - No Chat Reports (disables chat moderation)
 - Our Villager Trades (villager discounts are shared across the server)
+- Passthrough Signs (signs & item frames on chests will open the chest instead)
 - Shuffle (automatic block shuffling through keybind)
+- Responsive Shields (no more shield delay)
 - Simply Harvest (harvest crops by right-clicking)
+- Unlit Campfire (placed campfires are unlit)
 
 ## Client / Optional
 *these can be added and removed freely - you'll still be able to connect to the server*
 - Borderless Windows (borderless windowed instead of fullscreen)
+- Chat Heads (see heads in chat)
 - Client Tweaks (small QoL tweaks like hiding shields if not using sword, recipe book doesnt move inventory, and more)
+- Game Menu Mod Option (you can check/configure mods while in-game)
 - Inventory Profiles Next (inventory sorting, can use mouse wheel to transfer items individually, auto refills blocks)
 - Jade (see what you're looking at on the top of your screen)
 - Just Enough Items (scrollable item list in your inventory to view all items and their recipes)
@@ -65,6 +77,7 @@
 - Clumps (clusters xp orbs together)
 - Entity Culling (doesn't render the mobs you can't see)
 - FerriteCore
+- ModernFix (faster loading times)
 - Oculus (shaders)
 - Rubidium (boosts fps twofold or threefold)
 - Rubidium Extras (more optifine options)
@@ -77,6 +90,7 @@
 - Global Packs (allows us to add datapacks to everything in an easier way)
 
 ## Other
+- AttributeFix (fixes)
 - Entity Model Features (optifine feature port)
 - Entity Texture Features (optifine feature port)
 
@@ -86,7 +100,7 @@
 
 ## Will be added later
 these mods need more time in the oven
-- Snowy Spirit (christmas/snow themed decoration mod)
+- ~~Snowy Spirit (christmas/snow themed decoration mod)~~ **added**
 - Rats (adds rats with extremely in-depth mechanics as a pet)
 
 
@@ -167,3 +181,17 @@ You'll want to have the folders of both the old and new instance open by:
 - You can see what the enchantments from Domestication Innovation do [here](https://github.com/AlexModGuy/DomesticationInnovation/blob/63574a4cfd0cc9e2b3a3619926abfb449230ad52/src/main/resources/assets/domesticationinnovation/lang/en_us.json#L47)
 - If you want better animations for vanilla mobs, get the [Fresh Animations](https://www.curseforge.com/minecraft/texture-packs/fresh-animations) resource pack. It's compatible with the modpack
 - You can craft the Animal Dictionary to see where each newly added animal is found and what they do
+- Potoo spawns from Alex's Mobs are disabled. If you see any, **kill them on sight** (they cause major TPS issues)
+- Additional mobs were added to the list of mobs you can put in a cage (`supplementaries:cage_baby_catchables`):
+	- Camel
+	- Horse
+	- Donkey
+	- Mule
+	- Llama
+	- Strider
+	- Goat
+	- Mooshroom
+	- Panda
+	- Snow Leapord
+	- Tiger
+	- Maned Wolf
