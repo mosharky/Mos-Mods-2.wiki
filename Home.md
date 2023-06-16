@@ -55,7 +55,6 @@
 - Shuffle (automatic block shuffling through keybind)
 - Responsive Shields (no more shield delay)
 - Simply Harvest (harvest crops by right-clicking)
-- Unlit Campfire (placed campfires are unlit)
 
 ## Client / Optional
 *these can be added and removed freely - you'll still be able to connect to the server*
