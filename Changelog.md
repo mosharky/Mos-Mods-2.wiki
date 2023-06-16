@@ -3,7 +3,9 @@
 
 ***
 
-<b><h1 align="center">[v1.1] - 16/06/2023</h1></b>
+
+<b><h1 align="center"><a href="https://drive.google.com/file/d/14O7e7wsb-kvl5QFungJ3ndv3ary2Ul8m/view?usp=sharing">[v1.1.0] - 16/06/2023</a></h1></b>
+
 
 ## Added
 - AttributeFix (fixes)
@@ -52,3 +54,5 @@
 	- i think this causes that bug where keybinds get reset
 - Global Packs
 	- don't worry about this
+- Handcrafted
+	- the lag it produces is too insane. It'll be added back once it's all fixed up. Sorry to anyone who has already used the mod!
