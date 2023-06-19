@@ -52,8 +52,8 @@
 - No Chat Reports (disables chat moderation)
 - Our Villager Trades (villager discounts are shared across the server)
 - Passthrough Signs (signs & item frames on chests will open the chest instead)
-- Shuffle (automatic block shuffling through keybind)
 - Responsive Shields (no more shield delay)
+- Shuffle (automatic block shuffling through keybind)
 - Simply Harvest (harvest crops by right-clicking)
 
 ## Client / Optional
@@ -165,6 +165,19 @@ For the next two things, you'll want to have the folders of both the old and new
 1. Copy-paste the `options.txt` file from the old instance to the new
 
 
+## Transferring map data to a new IP
+The server IP might change due to an oopsie or two, so here's how to migrate your map data to the new IP
+
+1. Go to the "My Modpacks" menu in CurseForge
+2. Right click on the modpack instance and select "Open folder"
+3. Go to the "XaeroWaypoints" folder
+4. Delete the `Multiplayer_[new ip here]` folder if you loaded into the game already
+5. Rename the `Multiplayer_[old ip here]` to `Multiplayer_[new ip here]`
+	- keep in mind that the ip shouldn't have the port (the colon and the numbers after it)
+6. Repeat for the "XaeroWorldMap" folder
+
+
+
 ***
 
 
@@ -183,16 +196,3 @@ For the next two things, you'll want to have the folders of both the old and new
 - If you want better animations for vanilla mobs, get the [Fresh Animations](https://www.curseforge.com/minecraft/texture-packs/fresh-animations) resource pack. It's compatible with the modpack
 - You can craft the Animal Dictionary to see where each newly added animal is found and what they do
 - Potoo spawns from Alex's Mobs are disabled. If you see any, **kill them on sight** (they cause major TPS issues)
-- Additional mobs were added to the list of mobs you can put in a cage (`supplementaries:cage_baby_catchables`):
-	- Camel
-	- Horse
-	- Donkey
-	- Mule
-	- Llama
-	- Strider
-	- Goat
-	- Mooshroom
-	- Panda
-	- Snow Leapord
-	- Tiger
-	- Maned Wolf
