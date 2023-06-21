@@ -1,4 +1,75 @@
+<b><h1 align="center"><a href="https://drive.google.com/file/d/14O7e7wsb-kvl5QFungJ3ndv3ary2Ul8m/view?usp=sharing">[v1.2.0] - 21/06/2023</a></h1></b>
 
+## Added
+### Mods:
+- Ad Astra (space rocket mod thing! visit different planets)
+- AI improvements (performance)
+- Canary (performance)
+- Chimes (cool deco blocks)
+- Chunk Sending (server performance)
+- Clear Despawn (visually see items that are about to despawn)
+- Comforts (deco blocks)
+- Connectivity (performance)
+- Deepslate Stonecutting Datapack (silk-touched deepslate now stonecuttable)
+- Durability Tooltip (see tool durability at any time)
+- Dynamic View (server performance)
+- Farsight (you can increase render distance beyond the server's limit without drawing from the server)
+- Hellion's Sniffer+ (sniffer improvement mod, new cave biome too)
+- Login Protection (protection after logging in)
+- Lootr (player-unique loot, only works for chests that havent been opened yet)
+- No See, No Tick (performance)
+- Ping (apex legends pinging but in minecraft)
+- Server Performance - Smooth Chunk Save (performance)
+- Shulker Box Slot (shulker box slot as a backpack)
+- Snow! Real Magic! (snow now covers fences, stairs, grass, and a bunch more)
+- Spawncap Control Utility (slightly increased the mob spawn cap all-around)
+- Structure Essentials (server performance)
+- Undergarden (new dimension, boss, dungeons, more stuff to do!)
+- XaeroPlus (more featuers for Xaero's map)
+- Zetter (custom paintings)
+- Zetter Gallery (custom paintings)
+  
+### Other:
+- Added (silk touched) Deepslate stone cutter recipes 
+- Added recipes for Ash from Supplementaries
+- Added a resource pack for more humane Supplementaries cages
+- Added "Xaero's Minimap - Modded Support" resource pack (on by default)
+
+
+## Changed
+- Supplementaries cages can now pick up any mob
+- Budding Amethyst can now be Silk Touched
+- Enchantment descriptions now only display while holding shift
+- Increased XP Cost for the Normal & Advanced Enchanting Infusers
+
+
+## Updated mods
+  - Additional Lanterns
+  - Balm
+  - Clumps
+  - Collective
+  - Controlling
+  - Cosmetic Armor Reworked
+  - Inventory Profiles Next
+  - Just Enough Items
+  - Modonomicon
+  - Moonlight Lib
+  - Moonlight Lib
+  - More Axolotl Variants API
+  - More Axolotl Variants Mod
+  - Occultism
+  - OpenBlocks Trophies
+  - Resourcful Lib
+  - Searchables
+  - Simple Voice Chat
+  - Supplementaries
+  - Xaero's Minimap
+  - Xaero's World Map
+
+
+## Removed
+- Followers Teleport Too
+	- too buggy
 
 
 ***
