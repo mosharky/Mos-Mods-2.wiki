@@ -1,5 +1,5 @@
 
-<b><h1 align="center"><a href="https://github.com/mosharky/realm-gaming/wiki/Changelog#v130---26062023">[v1.3.0] - 26/06/2023</a></h1></b>
+<b><h1 align="center"><a href="https://drive.google.com/file/d/1SNwI2q33xPDoBT36U4OnY2JtkPJj2Msu/view?usp=sharing">[v1.3.0] - 04/07/2023</a></h1></b>
 ## Added
 ### Mods:
 - Appleskin
