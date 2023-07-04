@@ -43,6 +43,7 @@
 - Chalk
 - Nature's Compass
 - Snuffles
+- Applied Energistics 2
 
 ### Other:
 - Added Sand to Glass Blast Furnace Recipe
@@ -54,6 +55,14 @@
 - Beach biomes are now blacklisted from seasonal changes
 - Potoo re-enabled
 - Alex's Mobs stuff is now rideable after their update
+- Advanced Enchanting Infuser:
+	- Books enchanting disabled
+	- Enchanting no longer accepts previously enchanted gear
+	- Anvil enchantments disabled
+	- Repairing disabled
+	- Maximum enchantment cost raised from 20 to 40
+- Normal Enchanting Infuser:
+	- Maximum enchantment cost raised from 30 to 50
 
 ## Updated mods
 - like almost everything
