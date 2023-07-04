@@ -2,48 +2,48 @@
 <b><h1 align="center"><a href="https://drive.google.com/file/d/1SNwI2q33xPDoBT36U4OnY2JtkPJj2Msu/view?usp=sharing">[v1.3.0] - 04/07/2023</a></h1></b>
 ## Added
 ### Mods:
-- Appleskin
-- MmmMmmMmmMmm (Target Dummy)
-- Better Advancements
-- CraftTweaker
-- Polymorph
-- Better FPS - Render Distance
 - Almost Unified
-- Dragon Mounts
-- Structure Essentials
-- Aquamirae
-- Chunk Sending
-- Overflowing Bars
-- Bee Fix
-- You've Goat to be Kidding Me!
-- Supplementaries Squared
-- Regions Unexplored
-- Heartstone
-- Easy Shulker Boxes
-- Bedspreads
-- YDM's Fennec Fox
-- Caracal Mod
-- Charm of Undying
-- Bushier Flowers
-- Block Swap
-- Better Lily Pads
-- Haunted Harvest
-- YDM's Weapon Master
-- cat_jam
-- Moyai
-- Kawaii Dishes (fuck you)
-- Carpeted Stairs & Slabs
-- Death Counter
-- Krypton Reforged
-- Neruina
-- MineMention
-- JAMD - Just Another Mining Dimension
-- Snow Under Trees
-- Forgiving Void
-- Chalk
-- Nature's Compass
-- Snuffles
+- Appleskin
 - Applied Energistics 2
+- Aquamirae
+- Bedspreads
+- Bee Fix
+- Better Advancements
+- Better FPS - Render Distance
+- Better Lily Pads
+- Block Swap
+- Bushier Flowers
+- Caracal Mod
+- Carpeted Stairs & Slabs
+- cat_jam
+- Chalk
+- Charm of Undying
+- Chunk Sending
+- CraftTweaker
+- Death Counter
+- Dragon Mounts
+- Easy Shulker Boxes
+- Forgiving Void
+- Haunted Harvest
+- Heartstone
+- JAMD - Just Another Mining Dimension
+- Kawaii Dishes (fuck you)
+- Krypton Reforged
+- MineMention
+- MmmMmmMmmMmm (Target Dummy)
+- Moyai
+- Nature's Compass
+- Neruina
+- Overflowing Bars
+- Polymorph
+- Regions Unexplored
+- Snow Under Trees
+- Snuffles
+- Structure Essentials
+- Supplementaries Squared
+- YDM's Fennec Fox
+- YDM's Weapon Master
+- You've Goat to be Kidding Me!
 
 ### Other:
 - Added Sand to Glass Blast Furnace Recipe
