@@ -49,6 +49,7 @@
 - Added Cobblestone to Stone Blast Furnace Recipe
 
 ## Changed
+- Vanilla worldgen overhaul ;)
 - Reduced Charged Creeper spawn chance from 10% to 1%. the value randomly changed i guess?
 - Beach biomes are now blacklisted from seasonal changes
 - Potoo re-enabled
