@@ -1,4 +1,72 @@
-<b><h1 align="center"><a href="https://drive.google.com/file/d/14O7e7wsb-kvl5QFungJ3ndv3ary2Ul8m/view?usp=sharing">[v1.2.0] - 21/06/2023</a></h1></b>
+
+<b><h1 align="center"><a href="">[v1.3.0] - 26/06/2023</a></h1></b>
+## Added
+### Mods:
+- Appleskin
+- MmmMmmMmmMmm (Target Dummy)
+- Better Advancements
+- CraftTweaker
+- Polymorph
+- Better FPS - Render Distance
+- Almost Unified
+- Dragon Mounts
+- Structure Essentials
+- Aquamirae
+- Chunk Sending
+- Overflowing Bars
+- Bee Fix
+- You've Goat to be Kidding Me!
+- Supplementaries Squared
+- Regions Unexplored
+- Heartstone
+- Easy Shulker Boxes
+- Bedspreads
+- YDM's Fennec Fox
+- Caracal Mod
+- Charm of Undying
+- Bushier Flowers
+- Block Swap
+- Better Lily Pads
+- Haunted Harvest
+- YDM's Weapon Master
+- cat_jam
+- Moyai
+- Kawaii Dishes (fuck you)
+- Carpeted Stairs & Slabs
+- Death Counter
+- Krypton Reforged
+- Neruina
+- MineMention
+- JAMD - Just Another Mining Dimension
+- Snow Under Trees
+- Forgiving Void
+- Chalk
+- Nature's Compass
+- Snuffles
+
+### Other:
+- Added Sand to Glass Blast Furnace Recipe
+- Added Cobblestone to Stone Blast Furnace Recipe
+
+## Changed
+- Reduced Charged Creeper spawn chance from 10% to 1%. the value randomly changed i guess?
+- Beach biomes are now blacklisted from seasonal changes
+- Potoo re-enabled
+- Alex's Mobs stuff is now rideable after their update
+
+## Updated mods
+- like almost everything
+- does anyone even read this
+- updated forge version
+
+## Removed
+- Durability Tooltip (superseded)
+
+
+***
+
+
+<b><h1 align="center"><a href="https://drive.google.com/file/d/1DKFhbduaffb6vdF0Db0L3AZrrboaJfjz/view?usp=sharing">[v1.2.0] - 21/06/2023</a></h1></b>
 
 ## Added
 ### Mods:
@@ -10,7 +78,6 @@
 - Clear Despawn (visually see items that are about to despawn)
 - Comforts (deco blocks)
 - Connectivity (performance)
-- Deepslate Stonecutting Datapack (silk-touched deepslate now stonecuttable)
 - Durability Tooltip (see tool durability at any time)
 - Dynamic View (server performance)
 - Farsight (you can increase render distance beyond the server's limit without drawing from the server)
