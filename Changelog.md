@@ -33,8 +33,6 @@
 - im lazy
 
 ## Removed
-- Removed Game Menu Mod Options
-- Removed Neruina
 - Removed the /trigger commands (we have the normal ones now!), excluding:
 	- /trigger home
 	- /trigger homes
