@@ -11,7 +11,6 @@
 - Disabled the double food effect tooltip
 
 ## Updated
-- Applied Energistics 2
 - Better Lily Pads
 - Haunted Harvest (fixes the carved pumpkin bug!)
 - Supplementaries (speaker blocks fixed!)
