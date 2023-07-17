@@ -18,6 +18,8 @@
 ## Removed
 - Nothing
 
+***
+
 <b><h1 align="center"><a href="https://drive.google.com/file/d/12t08gxFVu1l_j3Qjm3387-514YozFj1K/view?usp=sharing">[v1.4.0] - 15/07/2023</a></h1></b>
 ## Added
 ### Mods:
@@ -59,6 +61,7 @@
 	- /trigger color
 
 
+***
 
 <b><h1 align="center"><a href="https://drive.google.com/file/d/1gOM4Pz1DATCzUz1Cmt9HJ0tJBvLgxHCn/view?usp=sharing">[v1.3.1] - 07/07/2023</a></h1></b>
 ## Added
@@ -89,6 +92,8 @@
 ## Removed
 - No See, No Tick - (this was a performance mod, might be the cause of certain weird stuff with villagers, and also causes a crash with another more important performance mod, Neruina)
 - Removed the custom vanilla overhaul thing (it was a datapack version of Areas Undefined)
+
+***
 <b><h1 align="center"><a href="https://drive.google.com/file/d/1SNwI2q33xPDoBT36U4OnY2JtkPJj2Msu/view?usp=sharing">[v1.3.0] - 04/07/2023</a></h1></b>
 ## Added
 ### Mods:
