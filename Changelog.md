@@ -1,7 +1,27 @@
+<b><h1 align="center"><a href="https://drive.google.com/file/d/1AeQCy4UKpfzJwO0rb5r1B0WwFyjwfRrQ/view?usp=sharing">[v1.4.1] - 17/07/2023</a></h1></b>
+## Added
+### Mods:
+- L_Enders_Cataclysm (oops)
+- FindMe
+
+### Other:
+- Nothing
+
+## Changed
+- Disabled the double food effect tooltip
+
+## Updated
+- Applied Energistics 2
+- Better Lily Pads
+- Haunted Harvest (fixes the carved pumpkin bug!)
+- Supplementaries (speaker blocks fixed!)
+
+## Removed
+- Nothing
+
 <b><h1 align="center"><a href="https://drive.google.com/file/d/12t08gxFVu1l_j3Qjm3387-514YozFj1K/view?usp=sharing">[v1.4.0] - 15/07/2023</a></h1></b>
 ## Added
 ### Mods:
-- Better Tags
 - Caupona
 - Elytra Slot
 - Farmer's Delight
