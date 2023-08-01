@@ -1,107 +1,16 @@
 *This is the information hub for the realm server thing! Take a look at the sidebar for faster navigation.*
 
-- The modpack, so far, has 73 mods. A good chunk of them are library or dependencies; they do nothing.
+- The modpack, so far, has 190 mods. A good chunk of them are library or dependencies; they do nothing.
 - 3-4 gb of ram allocated are recommended
 
 # Navigation
-- [Mod list](https://github.com/mosharky/realm-gaming/wiki#mod-list)
 - [Guides](https://github.com/mosharky/realm-gaming/wiki#guides)
 	- [Installing the modpack](https://github.com/mosharky/realm-gaming/wiki#installing-the-modpack)
 	- [Allocating more ram](https://github.com/mosharky/realm-gaming/wiki#allocating-more-ram)
 	- [Modifying the modpack](https://github.com/mosharky/realm-gaming/wiki#modifying-the-modpack)
 	- [Updating the modpack](https://github.com/mosharky/realm-gaming/wiki#updating-the-modpack)
 - [Additional Information](https://github.com/mosharky/realm-gaming/wiki#additional-information)
-***
-<b><h1 align="center">Mod List</h1></b>
-<i><p align="center">library/dependency mods not included</p></i>
-## Content
-- CC: Tweaked (programmable computers that do things for you if you know how to code in Lua (i have to learn the language so this isn't an unfair biased mod!!!!))
-- Occultism (talk to spirits, rituals, do some automation stuff, get high)
-
-
-## Mobs
-- Alex's Mobs (adds 89+ new mobs, very well made, all mobs have unique utilities, drops, etc)
-- Breedable Killer Rabbit (adds small chance for killer rabbit to be bred from two rabbits)
-- Domestication Innovation (more tameable vanilla mobs, more pet mechanics, pet improvements, pet enchantments)
-- More Axolotl Variants
-- Musical Foxes (lets foxes play horn sounds if there is one in their mouth)
-
-## Deco / Blocks
-- Additional Lanterns (lanterns can be turned on/off and dyed)
-- Dramatic Doors (1-block tall or 3-block tall doors)
-- Echo Chest (chest that sucks up surrounding items and experience)
-- Snowy Spirit (christmas furniture stuff!)
-- Supplementaries (miscellaneous & functional decorations)
-
-## Utility / QoL
-- Chunk Loaders (loads a given chunk at all times; useful for certain farms)
-- Controlling (allows searching for specific keybinds)
-- Corpse (keepInventory lite)
-- Cosmetic Armor (allows having a different armor set cosmetically, or you can hide the armor you're currently wearing)
-- DisguisedHeads (takes the players skin when wearing their head)
-- Double Doors (automatically opens the 2nd door when opening a double-door)
-- Enchantment Descriptions (descriptions)
-- Flourish (flower replication through bonemeal)
-- Followers Teleport Too (teleports pets when you teleport too through commands)
-- Hey Berry! (disables villager damage from berry bushes and player damage if armored)
-- HorseInBoat (horseinboat)
-- Leaves Be Gone (quicker leaf decay)
-- More Overlays Updated (you can search for items in your inventory and visualize light levels with a keybind)
-- Mouse Tweaks (mouse QoL stuff)
-- My Server Is Compatible (no more FML error)
-- No Chat Reports (disables chat moderation)
-- Our Villager Trades (villager discounts are shared across the server)
-- Passthrough Signs (signs & item frames on chests will open the chest instead)
-- Responsive Shields (no more shield delay)
-- Shuffle (automatic block shuffling through keybind)
-- Simply Harvest (harvest crops by right-clicking)
-
-## Client / Optional
-*these can be added and removed freely - you'll still be able to connect to the server*
-- Borderless Windows (borderless windowed instead of fullscreen)
-- Chat Heads (see heads in chat)
-- Client Tweaks (small QoL tweaks like hiding shields if not using sword, recipe book doesnt move inventory, and more)
-- Game Menu Mod Option (you can check/configure mods while in-game)
-- Inventory Profiles Next (inventory sorting, can use mouse wheel to transfer items individually, auto refills blocks)
-- Jade (see what you're looking at on the top of your screen)
-- Just Enough Items (scrollable item list in your inventory to view all items and their recipes)
-- Just Enough Professions (shows villager trades)
-- ShulkerBoxTooltip (shows the contents of a shulker box when hovering over it)
-- Simple Voice Chat (voice chat mod for the server)
-- Sound Physics Remastered (provides realistic sound attenuation, reverberation, and absorption through blocks, and is compatible with the voice chat mod)
-- Xaero's Minimap (minimap mod)
-- Xaero's World Map (world map mod)
-
-## Performance
-- Clumps (clusters xp orbs together)
-- Entity Culling (doesn't render the mobs you can't see)
-- FerriteCore
-- ModernFix (faster loading times)
-- Oculus (shaders)
-- Rubidium (boosts fps twofold or threefold)
-- Rubidium Extras (more optifine options)
-- Seamless (combines block collision boxes)
-- Spark (allows us to profile performance-decreasing)
-- TexTrue's Rubidium Options (rubidium addon to make the options look better)
-
-## Modpack tools
-- Info Datapack (allows us to add tooltips to certain items)
-- Global Packs (allows us to add datapacks to everything in an easier way)
-
-## Other
-- AttributeFix (fixes)
-- Entity Model Features (optifine feature port)
-- Entity Texture Features (optifine feature port)
-
-## Non-mods included
-- Custom datapack to make it all work
-- Fresh Animations (vanilla mob animations remade, very optional)
-
-## Will be added later
-these mods need more time in the oven
-- ~~Snowy Spirit (christmas/snow themed decoration mod)~~ **added**
-- Rats (adds rats with extremely in-depth mechanics as a pet)
-
+	- Useful commands
 
 
 ***
@@ -116,7 +25,7 @@ these mods need more time in the oven
 ![](https://i.imgur.com/je11mGX.png)
 
 
-4. Download the [latest modpack zip file](https://drive.google.com/drive/folders/17IV8x7djreMBMwFRBoGeBnIrVEKZuKd7?usp=sharing) file and import it
+4. Download the [latest modpack update](https://github.com/mosharky/realm-gaming/releases/latest) file and import it
 5. You should now see a new instance, "Minecraft Realm Gaming". You can start playing from here! Just hover over the instance and hit "play".
 
 
@@ -151,7 +60,7 @@ Before you modify, you should:
 ## Updating the modpack
 If an update occurs, everyone will have to import the zip file again. This means that some client-side data won't transfer (minimap data, personal modifications to the modpack, settings, keybinds, etc)
 
-In order to update, just repeat steps 3-5 of the installation guide, except with the latest version of the modpack.
+In order to update, just repeat steps 3-5 of the [installation guide](https://github.com/mosharky/realm-gaming/wiki#installing-the-modpack), except with the [latest version](https://github.com/mosharky/realm-gaming/releases/latest) of the modpack.
 
 For the next two things, you'll want to have the folders of both the old and new instance open by:
 1. Going to the "My Modpacks" menu in CurseForge
@@ -190,9 +99,36 @@ The server IP might change due to an oopsie or two, so here's how to migrate you
 	- Left clicking or pressing "R"  on an item will show you how to obtain it (what recipes output that item)
 	- Right clicking or pressing "U" on an item will show you its uses (what recipes use that item)
 - You can press R to toggle a shuffle through the blocks in your inventory for easier "randomized" block placement
-- You can press 0 in your numpad to disable the widget at the top of your screen when you look at something
-- You can see what the enchantments from I Wanna Skate do [here](https://github.com/AlexModGuy/IWannaSkate/blob/e0a29a592c9406c29ae14149503fbe737caba400/src/main/resources/assets/iwannaskate/lang/en_us.json#LL123C54-L123C54)
-- You can see what the enchantments from Domestication Innovation do [here](https://github.com/AlexModGuy/DomesticationInnovation/blob/63574a4cfd0cc9e2b3a3619926abfb449230ad52/src/main/resources/assets/domesticationinnovation/lang/en_us.json#L47)
-- If you want better animations for vanilla mobs, get the [Fresh Animations](https://www.curseforge.com/minecraft/texture-packs/fresh-animations) resource pack. It's compatible with the modpack
-- You can craft the Animal Dictionary to see where each newly added animal is found and what they do
-- Potoo spawns from Alex's Mobs are disabled. If you see any, **kill them on sight** (they cause major TPS issues)
+- You can press 0 in your numpad to configure the widget at the top of your screen when you look at something
+- There are multiple resource packs packaged with the modpack - I'd recommend enabling Fresh Animations!
+- You can craft the Animal Dictionary to see where each newly added animal is found and what they do!
+
+
+## Useful commands
+*ignore the [ ] brackets*
+
+### Misc commands:
+- `/kickme` - Kicks yourself from the server
+- `/trashcan` - Opens an inventory where items get deleted when placed in and closed
+- `/hat` - Puts item currently in main hand in helmet slot making it your 'hat'
+- `/nickname [newname]` - Changes nickname in chat
+
+### Teleport commands:
+- `/back` - Teleports to previous location. Can be used multiple times **(previously ``/trigger back`)**
+- `/spawn` - Teleports you to spawn **(previously `/trigger spawn`)**
+- `/rtp` - Teleports you to a random location 500-30,000 blocks from spawn
+
+- `/home [name]` - Teleports to a home **(previously `/trigger home`)**
+- `/sethome [name]` - Sets home **(previously `/trigger sethome`)**
+- `/delhome [name]` - Deletes a home **(previously `/trigger delhome`)**
+- `/listhomes` - Lists all homes **(previously `/trigger homes`)**
+
+- `/warp [name]` - Teleports to a warp
+- `/setwarp [name] `- Sets warp (admins only)
+- `/delwarp [name]` - Deletes a warp (admins only)
+- `/listwarps` - Lists all warps
+
+- `/tpa [player]` - Requests teleportation to player **(previously `/trigger tpa set`)**
+- `/tpahere [player]` - Requests player to teleport to you
+- `/tpaccept [id]` - Accepts request (will have a button for it on screen) **(previously `/trigger tpaccept`)**
+- `/tpadeny [id]` - Denies request (will have a button for it on screen)
