@@ -10,7 +10,7 @@
 	- [Modifying the modpack](https://github.com/mosharky/realm-gaming/wiki#modifying-the-modpack)
 	- [Updating the modpack](https://github.com/mosharky/realm-gaming/wiki#updating-the-modpack)
 - [Additional Information](https://github.com/mosharky/realm-gaming/wiki#additional-information)
-	- Useful commands
+	- [Useful commands](https://github.com/mosharky/realm-gaming/wiki#useful-commands)
 
 
 ***
