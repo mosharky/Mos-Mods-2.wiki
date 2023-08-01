@@ -114,7 +114,7 @@ The server IP might change due to an oopsie or two, so here's how to migrate you
 - `/nickname [newname]` - Changes nickname in chat
 
 ### Teleport commands:
-- `/back` - Teleports to previous location. Can be used multiple times **(previously ``/trigger back`)**
+- `/back` - Teleports to previous location. Can be used multiple times **(previously `/trigger back`)**
 - `/spawn` - Teleports you to spawn **(previously `/trigger spawn`)**
 - `/rtp` - Teleports you to a random location 500-30,000 blocks from spawn
 
