@@ -1,3 +1,45 @@
+<b><h1 align="center"><a href="https://drive.google.com/file/d/1iz6aWE3zEUadwjqVKXeIlc4_KxfiKRlk/view?usp=sharing">[v1.4.2] - 01/08/2023</a></h1></b>
+
+## Added
+### Mods:
+- Armor Statues
+- Create Enchantment Industry
+- Create Jetpack
+	- [for all my haters:](https://tenor.com/view/minecraft-create-mod-technology-gif-25752533)
+- Giacamo's Chat Fix
+- Just Enough Resources
+- RightClickHarvest
+- Serene Seasons Fix
+- SerializationIsBad
+- Straw Statues
+- Trample No More
+
+## Changed
+- Downgraded forge version for funszies
+- Disabled the "Load My Fucking Tags" message
+- Removed `/back` cooldown
+- Enabled `/rtp` command (randomly teleport anywhere between 1500-30,000 blocks from spawn)
+	- Has a cooldown of 10 minutes
+	- Cannot do it in The End
+- Enabled spawns on the main End Dragon Island
+
+## Updated
+- a lot of mods:
+	- Fixed snowy grass not melting in other seasons
+	- Fixed Twilight Forest stuff causing performance problems
+	- Reduced Sunken City spawn rate
+	- Tidal hook volume reduced
+
+## Removed
+- SimplyHarvesting
+- SpawnCapControlUtility (apparently I accidentally kept the stupid increase mob spawning mod)
+
+
+
+
+
+***
+
 <b><h1 align="center"><a href="https://drive.google.com/file/d/1AeQCy4UKpfzJwO0rb5r1B0WwFyjwfRrQ/view?usp=sharing">[v1.4.1] - 17/07/2023</a></h1></b>
 ## Added
 ### Mods:
