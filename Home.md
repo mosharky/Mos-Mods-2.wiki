@@ -1,7 +1,7 @@
 *This is the information hub for the realm server thing! Take a look at the sidebar for faster navigation.*
 
 - The modpack, so far, has 190 mods. A good chunk of them are library or dependencies; they do nothing.
-- 3-4 gb of ram allocated are recommended
+- 4gb of ram allocation is required
 
 # Navigation
 - [Guides](https://github.com/mosharky/realm-gaming/wiki#guides)
@@ -33,11 +33,12 @@
 The modpack needs just a bit more ram allocated than vanilla Minecraft.
 1. On CurseForge, on the bottom left, click the cog-wheel icon "Settings"
 2. Go to Game Specific settings with Minecraft
-3. Scroll down to Java settings and allocate 3-4000MB (recommended 4096)
+3. Scroll down to Java settings and allocate 4000MB
+	- 6-8gb of memory allocation is recommended if your system has more than 16gb of ram
 
 
 ## Modifying the modpack
-If you want to modify the modpack at all, you can only add & remove "Client" and "Performance" mods if you'd like to play on the server. To see which is which, refer to the mod list (scroll up a while)
+If you want to modify the modpack at all, you can only add & remove "Client" and "Performance" mods if you'd like to play on the server.
 
 Before you modify, you should:
 1. Click on the "Minecraft Realm Gaming" instance
@@ -91,14 +92,13 @@ The server IP might change due to an oopsie or two, so here's how to migrate you
 
 
 <b><h1 align="center">Additional Information</h1></b>
-- If you want shaders, you'll have to install the [Oculus](https://www.curseforge.com/minecraft/mc-mods/oculus)) mod. It introduces a few visual bugs, even if not using shaders, so we opted to keep this mod out of the modpack and leave it as a choice for anyone to make
+- If you want shaders, you'll have to install the [Oculus](https://www.curseforge.com/minecraft/mc-mods/oculus) mod. It could introduce a few visual bugs, even if you're not using shaders, so we opted to keep this mod out of the modpack and leave it as a choice for anyone to make
 - You can check out every mod we've got when on the main menu with the "Mods" button
 	- if you'd like to disable the sound physics mod, you can by navigating to it and configuring it 
 - About that right-hand item display stuff:
-	- You can toggle the display by pressing CTRL + O. Recommended since having it up does decrease performance,.
-	- Left clicking or pressing "R"  on an item will show you how to obtain it (what recipes output that item)
-	- Right clicking or pressing "U" on an item will show you its uses (what recipes use that item)
-- You can press R to toggle a shuffle through the blocks in your inventory for easier "randomized" block placement
+	- You can toggle the display by pressing CTRL + O. Might be beneficial since the inventory menu might not perform to your liking because of the item display
+	- Pressing "R"  on an item will show you how to obtain it (what recipes output that item)
+	- Pressing "U" on an item will show you its uses (what recipes use that item)
 - You can press 0 in your numpad to configure the widget at the top of your screen when you look at something
 - There are multiple resource packs packaged with the modpack - I'd recommend enabling Fresh Animations!
 - You can craft the Animal Dictionary to see where each newly added animal is found and what they do!
@@ -114,21 +114,21 @@ The server IP might change due to an oopsie or two, so here's how to migrate you
 - `/nickname [newname]` - Changes nickname in chat
 
 ### Teleport commands:
-- `/back` - Teleports to previous location. Can be used multiple times **(previously `/trigger back`)**
-- `/spawn` - Teleports you to spawn **(previously `/trigger spawn`)**
+- `/back` - Teleports to previous location
+- `/spawn` - Teleports you to spawn
 - `/rtp` - Teleports you to a random location 500-30,000 blocks from spawn
 
-- `/home [name]` - Teleports to a home **(previously `/trigger home`)**
-- `/sethome [name]` - Sets home **(previously `/trigger sethome`)**
-- `/delhome [name]` - Deletes a home **(previously `/trigger delhome`)**
-- `/listhomes` - Lists all homes **(previously `/trigger homes`)**
+- `/home [name]` - Teleports to a home
+- `/sethome [name]` - Sets home
+- `/delhome [name]` - Deletes a home
+- `/listhomes` - Lists all homes
 
 - `/warp [name]` - Teleports to a warp
 - `/setwarp [name] `- Sets warp (admins only)
 - `/delwarp [name]` - Deletes a warp (admins only)
 - `/listwarps` - Lists all warps
 
-- `/tpa [player]` - Requests teleportation to player **(previously `/trigger tpa set`)**
+- `/tpa [player]` - Requests teleportation to player
 - `/tpahere [player]` - Requests player to teleport to you
-- `/tpaccept [id]` - Accepts request (will have a button for it on screen) **(previously `/trigger tpaccept`)**
+- `/tpaccept [id]` - Accepts request (will have a button for it on screen)
 - `/tpadeny [id]` - Denies request (will have a button for it on screen)
