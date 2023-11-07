@@ -1,6 +1,6 @@
 *This is the information hub for the realm server thing! Take a look at the sidebar for faster navigation.*
 
-- The modpack, so far, has 190 mods. A good chunk of them are library or dependencies; they do nothing.
+- The modpack, so far, has 260 mods. A good chunk of them are library or dependencies; they do nothing.
 - 4gb of ram allocation is required
 
 # Navigation
@@ -91,9 +91,11 @@ The modpack needs just a bit more ram allocated than vanilla Minecraft.
 1. On CurseForge, on the bottom left, click the cog-wheel icon "Settings"
 2. Go to Game Specific settings with Minecraft
 3. Scroll down to Java settings and allocate your desired memory with the slider
-   - 4000MB of memory is required at minimum
-   - If your system runs on Windows 10 or lower, you might be able to allocate 5000MB
-   - 6000-8000MB of memory is recommended if your system has more than 16gb of ram
+   - 4000MB of memory is required at a minimum
+   - 4200MB is the maximum that can be allocated if you have 8GB of ram without crushing your computer
+     - If your system runs on Windows 10 or lower, you might be able to allocate 5000MB
+   - 6000-8500MB of memory is recommended if your system has more than 16gb of ram
+     - Do not go higher than 8500MB. You'll lose performance.
 
 
 ## Optimizing memory usage
